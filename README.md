@@ -21,3 +21,7 @@ Fracciones parciales / completar cuadrado, sustitución trigonométrica, integra
 
 ## Estructura
 `src/ast.js` (simplificador) · `parser.js` · `diff.js` · `eval.js` · `latex.js` · `integrate.js` (reglas y pasos) · `definite.js` · `plot.js` · `app.js`
+
+## hetor.dev/tools/integral
+
+`wrangler.jsonc` publica la app en `https://hetor.dev/tools/integral/` y la mantiene en su URL `workers.dev`. `worker.js` quita el prefijo antes de buscar cada archivo. No requiere variables ni cambios en el panel (Deploy command: `npx wrangler deploy`).
