@@ -5,7 +5,7 @@ Resuelve integrales indefinidas y definidas mostrando **cada paso con su justifi
 
 ## Uso
 - Local: `npm start` y abrir http://localhost:8080 (o cualquier servidor estático; despliega tal cual en Vercel/GitHub Pages).
-- Tests: `npm test` (81 pruebas; cada antiderivada se verifica derivando numéricamente).
+- Pruebas: `npm test` (81; cada antiderivada se valida con derivación numérica).
 
 ## Fase 1 (implementada)
 - Parser (`2x`, `x^2`, `sqrt`, `pi`, `e`, funciones trig/hiperbólicas/ln/exp), con errores claros.
